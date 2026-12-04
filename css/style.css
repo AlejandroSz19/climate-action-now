@@ -68,6 +68,10 @@ h5,{
 	font-size: 20px;
 }
 
+.FAQ details[open] summary::after {
+	content: "−";
+}
+
 .myth-buttons{
 	
 	display:flex;
@@ -89,7 +93,7 @@ main{
 
 .important-text{
 	
-	font-size : 21px;
+	font-size : 24px;
 	
 }
 
@@ -99,6 +103,13 @@ main{
 	gap: 30px;
 	max-width: 600px;   
 	margin: 0 auto;    
+}
+
+#question-text{
+	
+	margin: 15px;
+	font-weight : 700;
+	
 }
 
 #answer{
