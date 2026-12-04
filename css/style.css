@@ -13,6 +13,7 @@
 	font-weight: 700;
 }
 
+
 body {
 	font-family: "Open Sans", sans-serif;
 	color: var(--text);
@@ -22,15 +23,41 @@ h1,
 h2,
 h3,
 h5,{
-	font-family: "Montserrat", sans-serif; /* or whatever you meant to put here */
+	font-family: "Montserrat", sans-serif; 
 }
 
+/* Alejandro Szeplaki. */
 .card-container,
 .fun-container{
-	
+	flex-wrap: wrap;
 	display: flex;
 	gap: 20px;
 	
+	
+}
+
+.myth-buttons{
+	
+	display:flex;
+	justify-content: space-between;
+	margin-top: auto;
+	
+}
+
+main{
+	
+	margin:50px;
+	
+}
+
+.row{
+	
+	margin-bottom: 100px;
+}
+
+.important-text{
+	
+	font-size : 21px;
 	
 }
 
@@ -42,6 +69,14 @@ h5,{
 	margin: 0 auto;    
 }
 
+#answer{
+	
+	border-radius : 5px;
+	border-style: solid;
+	border-color: #2F6B3F ;
+}
+
+/* Alejandro Szeplaki. */
 
 
 .navbar-brand {
